@@ -1,0 +1,10 @@
+/target/
+.nbproject/
+.settings/
+.classpath
+.project
+.metadata
+*.class
+*.jar
+*.war
+*.ear
